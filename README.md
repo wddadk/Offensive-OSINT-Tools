@@ -241,6 +241,7 @@ Nickname search tools.
 * [recon-ng](https://github.com/lanmaster53/recon-ng/)
 * [SocialPath](https://github.com/woj-ciech/SocialPath)
 * [Castrick](https://castrickclues.com/)
+* [TraceFind](https://tracefind.info/)
 
 ## [↑](#-table-of-contents) Phone number
 
