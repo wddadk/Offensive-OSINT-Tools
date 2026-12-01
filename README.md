@@ -157,6 +157,7 @@ Threat Intelligence tools containing extensive company information, subdomains, 
 * [Alienvault](https://otx.alienvault.com/)
 * [DomScan](https://domscan.net/tools/security) - Domain intelligence for DNS, WHOIS/RDAP, TLS, subdomains, reputation, redirects, and typosquatting.
 * [Hudson Rock - Cybercrime Intelligence Tools](https://www.hudsonrock.com/threat-intelligence-cybercrime-tools)
+* [Dark Radar](https://investigation.darkradar.com/investigate) - Infostealer leak search for domains, emails and usernames, with a free API.
 * [LeakRadar](https://leakradar.io)
 * [Have I Been Ransomed?](https://haveibeenransom.com/) - Checks whether an email, phone number or company appears in ransomware leaks, stealer logs or traditional breaches. Free web search; the API is paid.
 * [Breach House](https://breach.house/) - Free, open search over ransomware leaks, stealer logs, traditional breaches and leads, by company, domain or email.
