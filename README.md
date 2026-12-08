@@ -185,6 +185,7 @@ Tools for viewing the DNS history of a domain.
 * [Viewdns](https://viewdns.info/)
 * [TI.defender.microsoft](https://ti.defender.microsoft.com/)
 * [Securitytrails](https://securitytrails.com/)
+* [WhoisFreaks](https://whoisfreaks.com/tools/dns/history/lookup) - DNS history lookup with timestamped snapshots of A, AAAA, MX, NS, SPF, SOA, TXT and CNAME records for any domain.
 ## [](#-table-of-contents) Certifications
 
 * [Crt.sh](https://crt.sh/)
