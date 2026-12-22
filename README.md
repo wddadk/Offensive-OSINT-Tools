@@ -216,6 +216,7 @@ Tools that help in passive/semi-passive analysis of Microsoft Exchange.
 Tools for investigating Telegram chats.
 
 * [Telepathy](https://github.com/jordanwildon/Telepathy)
+* [ScrapingRabbit Telegram Channel Viewer](https://scrapingrabbit.com/free-tools/telegram-channel-viewer) - Free web page that shows a public channel's title, description, subscriber count and 20 newest posts with dates and views, with CSV export and no Telegram account
 
 ## [↑](#-table-of-contents) Google Dorks
 
