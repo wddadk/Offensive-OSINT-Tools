@@ -161,6 +161,7 @@ Threat Intelligence tools containing extensive company information, subdomains, 
 * [LeakRadar](https://leakradar.io)
 * [Have I Been Ransomed?](https://haveibeenransom.com/) - Checks whether an email, phone number or company appears in ransomware leaks, stealer logs or traditional breaches. Free web search; the API is paid.
 * [Breach House](https://breach.house/) - Free, open search over ransomware leaks, stealer logs, traditional breaches and leads, by company, domain or email.
+* [VantaPrism Cybercrime Intelligence](https://vantaprism.io/threat-report) - Free infostealer exposure search for emails, usernames, domains and IPs, including the subdomains and login URLs leaked for a company. No account needed; free API.
 
 ## [↑](#-table-of-contents) Network Info
 
