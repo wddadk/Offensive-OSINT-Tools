@@ -82,6 +82,7 @@ Tools that help you collect email addresses. Usually the search requires the dom
 * [Emailosint](https://emailosint.org/) - EmailOSINT turns a single email into a full digital profile
 * [Fingerprint-to](https://fingerprint.to/) -  Search Public Profiles Across many Platforms
 * [Opsis](https://useopsis.com/) - Search an email address or username across 1,000+ sites and see which accounts exist
+* [UserSearch](https://usersearch.com/) - Email, username and phone research using multiple premium OSINT providers, with cases and reports. Some username searches work without an account; full platform access requires an account and premium data is paid.
 
 ## [↑](#-table-of-contents) SubDomain's
 
