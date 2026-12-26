@@ -178,6 +178,7 @@ IP/Domain network analysis tools.
 * [Whoisxmlapi](https://main.whoisxmlapi.com/)
 * [CC.LA](https://cc.la) - WHOIS/RDAP lookup, DNS records, name server history, IP WHOIS, SSL certificate search, and network diagnostics.
 * [PendingDelete.net](https://pendingdelete.net) - Free daily lists of domains in redemption and pending delete with registry-confirmed drop times, plus WHOIS/RDAP lookups.
+* [NetAPI](https://netapi.com/datasets-all-domains/) - Daily datasets of all registered domains in 1,400+ TLDs with nameservers, IP, registrar and WHOIS dates, plus the domains registered in the last 24 hours.
 
 ## [↑](#-table-of-contents) DnsHistory
 
