@@ -163,6 +163,7 @@ Threat Intelligence tools containing extensive company information, subdomains, 
 * [Have I Been Ransomed?](https://haveibeenransom.com/) - Checks whether an email, phone number or company appears in ransomware leaks, stealer logs or traditional breaches. Free web search; the API is paid.
 * [Breach House](https://breach.house/) - Free, open search over ransomware leaks, stealer logs, traditional breaches and leads, by company, domain or email.
 * [Proofile Business Due Diligence](https://proofile.ai/diligence) - Automated public-records OSINT screening for companies, executives, and handles covering corporate filings, dissolved LLCs, civil lawsuits, liens, and domain history (free preview).
+* [ScanMalware](https://scanmalware.com/) - Free URL scanner with a public scan archive: search past scans by domain, IP, ASN, JARM or favicon hash to find related phishing pages, or scan a link in isolated analysis environments. AI names the scam type of suspicious pages.
 
 ## [↑](#-table-of-contents) Network Info
 
