@@ -179,6 +179,7 @@ IP/Domain network analysis tools.
 * [CC.LA](https://cc.la) - WHOIS/RDAP lookup, DNS records, name server history, IP WHOIS, SSL certificate search, and network diagnostics.
 * [PendingDelete.net](https://pendingdelete.net) - Free daily lists of domains in redemption and pending delete with registry-confirmed drop times, plus WHOIS/RDAP lookups.
 * [NetAPI](https://netapi.com/datasets-all-domains/) - Daily datasets of all registered domains in 1,400+ TLDs with nameservers, IP, registrar and WHOIS dates, plus the domains registered in the last 24 hours.
+* [DomainKits](https://domainkits.com/search/nrds) - Search newly registered domains by keyword or TLD, or browse them all, with filters for date, length, nameserver, MX and more: 60 days of data across major TLDs, updated every 15 minutes. Reverse nameserver (NS) lookup, updated daily, and subdomain finder.
 
 ## [↑](#-table-of-contents) DnsHistory
 
