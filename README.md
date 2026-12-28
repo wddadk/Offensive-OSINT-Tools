@@ -113,6 +113,7 @@ Tools for automatic search of subdomains. Most of them require API keys to work 
 * [Nmmapper](https://nmmapper.com/)
 * [subdomainfinder.c99.](https://subdomainfinder.c99.nl/) - A subdomain finder is a tool used to find the subdomains of a given domain.
 * [SubDomainRadar.io](https://subdomainradar.io) - Discover hidden subdomains with unparalleled accuracy and speed
+* [Whoisfreaks](https://whoisfreaks.com/tools/subdomains/lookup) - Subdomain finder with first seen and last seen dates and active or inactive status. The first few results show without login, the full list needs a free account.
 
 ## [↑](#-table-of-contents) URLs
 
@@ -157,6 +158,7 @@ Threat Intelligence tools containing extensive company information, subdomains, 
 * [ThreatBook](https://threatbook.io/)
 * [Alienvault](https://otx.alienvault.com/)
 * [DomScan](https://domscan.net/tools/security) - Domain intelligence for DNS, WHOIS/RDAP, TLS, subdomains, reputation, redirects, and typosquatting.
+* [Whoisfreaks Domain Reputation](https://whoisfreaks.com/tools/domain-reputation/lookup) - Checks a domain and gives a verdict: safe, low risk, suspicious, malicious or unknown. The trust score and the reasons need a free account.
 * [Hudson Rock - Cybercrime Intelligence Tools](https://www.hudsonrock.com/threat-intelligence-cybercrime-tools)
 * [Dark Radar](https://investigation.darkradar.com/investigate) - Infostealer leak search for domains, emails and usernames, with a free API.
 * [LeakRadar](https://leakradar.io)
