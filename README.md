@@ -282,6 +282,7 @@ Tools for searching, gathering information from cloud.
 * [Gasmask](https://github.com/twelvesec/gasmask)
 * [Th3inspector](https://github.com/Moham3dRiahi/Th3inspector)
 * [Cylect.io](https://cylect.io/)
+* [LinkedIn Profile Scraper (Apify)](https://apify.com/johnvc/linkedin-profile-api) - Unofficial API that takes public LinkedIn profile URLs and returns experience, education, skills and location as JSON (Apify account needed)
 
 ## [↑](-table-of-contents) Useful links
 
